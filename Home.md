@@ -47,4 +47,4 @@ xero_commerce 체크 후 켜기
 
 ### 주의사항
 
-설치후에 반드시 필요한 쇼핑몰페이지 설정이 있습니다. 자세한 사항은 [설정하기](https://github.com/akasima/xero_commerce/wiki/%EC%8B%9C%EC%9E%91%ED%95%98%EA%B8%B0) 페이지를 참조해주세요.
+설치후에 반드시 필요한 쇼핑몰페이지 설정이 있습니다. 자세한 사항은 [설정하기](https://github.com/akasima/xero_commerce/wiki/설정하기) 페이지를 참조해주세요.
