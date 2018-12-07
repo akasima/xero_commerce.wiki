@@ -1,4 +1,4 @@
-1. [시작하기](https://github.com/akasima/xero_commerce/wiki/%EC%8B%9C%EC%9E%91%ED%95%98%EA%B8%B0)
+1. [시작하기|시작하기]
 1. [설정하기](https://github.com/akasima/xero_commerce/wiki/설정하기)
 1. 쇼핑몰 둘러보기
     1. [쇼핑몰 메인 화면](  https://github.com/akasima/xero_commerce/wiki/%EC%87%BC%ED%95%91%EB%AA%B0-%EB%A9%94%EC%9D%B8%ED%99%94%EB%A9%B4)
